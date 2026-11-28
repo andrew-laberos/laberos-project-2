@@ -2538,6 +2538,211 @@ section,
   color: #ffffff;
 }
 
+/*--------------------------------------------------------------
+# KCC About Page Layout
+--------------------------------------------------------------*/
+.about-page .page-title {
+  --background-color: #06071a;
+  --heading-color: #ffffff;
+  --default-color: rgba(255, 255, 255, 0.78);
+  background:
+    linear-gradient(90deg, rgba(6, 7, 26, 0.96), rgba(26, 35, 126, 0.72)),
+    url("../img/about/about-1.webp") center 48% / cover no-repeat;
+}
+
+.about-page .page-title .heading {
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  padding: 72px 0;
+  border-top: 0;
+}
+
+.about-page .page-title .heading .row {
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+
+.about-page .page-title .heading h1 {
+  max-width: 720px;
+  margin-bottom: 16px;
+  color: #ffffff;
+  font-size: clamp(44px, 6vw, 72px);
+  line-height: 1;
+}
+
+.about-page .page-title .heading p {
+  max-width: 660px;
+  color: #f6d24b;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.about-page .page-title nav {
+  background: rgba(6, 7, 26, 0.92);
+}
+
+.about-page #about-us {
+  padding: 96px 0;
+  background: #fffdf7;
+}
+
+.about-page #about-us .row {
+  align-items: center;
+}
+
+.about-page #about-us img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.about-page #about-us .content {
+  padding: 20px 48px;
+}
+
+.about-page #about-us .content h3 {
+  max-width: 560px;
+  margin-bottom: 18px;
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.08;
+}
+
+.about-page #about-us .content .fst-italic {
+  max-width: 620px;
+  color: color-mix(in srgb, var(--default-color), transparent 15%);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.about-page #counts {
+  padding: 0;
+  background: #fbf7ec;
+}
+
+.about-page #counts .container {
+  border: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+  border-width: 0 1px;
+}
+
+.about-page #counts .stats-item {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+}
+
+.about-page #counts .col-lg-3:last-child .stats-item {
+  border-right: 0;
+}
+
+.about-page #testimonials {
+  padding: 96px 0;
+  background: #ffffff;
+}
+
+.about-page #testimonials .section-title {
+  margin-bottom: 42px;
+  padding-bottom: 0;
+}
+
+.about-page #testimonials .testimonial-item {
+  min-height: 280px;
+  padding: 32px;
+  border: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.about-page #testimonials .testimonial-item .testimonial-img {
+  width: 72px;
+  height: 72px;
+  border: 0;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+@media (max-width: 991px) {
+  .about-page #about-us .content {
+    padding: 24px 0 0;
+  }
+
+  .about-page #counts .stats-item {
+    border-right: 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+  }
+
+  .about-page #counts .col-lg-3:last-child .stats-item {
+    border-bottom: 0;
+  }
+}
+
+.about-page .pillars {
+  background: #06071a;
+}
+
+.about-page .pillars .section-title h2,
+.about-page .pillars .section-title p {
+  color: #ffffff;
+}
+
+.about-page .pillars .pillar-card {
+  min-height: 280px;
+  height: 100%;
+  padding: 34px;
+  border: 1px solid rgba(212, 160, 23, 0.42);
+  border-radius: 8px;
+  background: #1a2350;
+  transition: 0.3s;
+}
+
+.about-page .pillars .pillar-card:hover {
+  transform: translateY(-6px);
+  background: #202d70;
+}
+
+.about-page .pillars .pillar-number {
+  display: block;
+  margin-bottom: 48px;
+  color: #f6d24b;
+  font-family: var(--heading-font);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.about-page .pillars .pillar-card h3 {
+  margin-bottom: 12px;
+  color: #ffffff;
+  font-size: 21px;
+}
+
+.about-page .pillars .pillar-card p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .about-page .page-title .heading {
+    min-height: 320px;
+  }
+
+  .about-page .page-title .heading h1 {
+    font-size: 44px;
+  }
+
+  .about-page #about-us,
+  .about-page #testimonials {
+    padding: 64px 0;
+  }
+
+  .about-page #counts .container {
+    border: 0;
+  }
+}
+
 @media (max-width: 991px) {
   .index-page .admissions-panel {
     grid-template-columns: 1fr;
@@ -2560,6 +2765,541 @@ section,
 
   .index-page .admissions-actions a {
     width: 100%;
+  }
+}
+
+/*--------------------------------------------------------------
+# Community and Event Polishing
+--------------------------------------------------------------*/
+.trainers-page .member {
+  min-height: 250px;
+  border-top: 4px solid var(--accent-color);
+}
+
+.trainers-page .member-info {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left !important;
+  padding: 36px;
+}
+
+.trainers-page .member-info h4 {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+.trainers-page .member-info span {
+  margin-bottom: 12px;
+  color: var(--accent-color);
+  font-style: normal;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.trainers-page .member-info p {
+  padding-top: 0;
+  margin: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  font-size: 15px;
+  font-style: normal;
+  line-height: 1.7;
+}
+
+.events-page .card-img {
+  height: 260px;
+}
+
+.events-page .card-img img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.events-page .card-body {
+  min-height: 220px;
+  padding: 28px;
+}
+
+.events-page .card-title {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+/*--------------------------------------------------------------
+# Cross-Page Layout Fixes
+--------------------------------------------------------------*/
+* {
+  box-sizing: border-box;
+}
+
+img,
+iframe {
+  max-width: 100%;
+}
+
+.header .container,
+.page-title .container,
+.section > .container,
+.footer > .container {
+  max-width: 1320px;
+}
+
+.header .logo {
+  min-width: 118px;
+  flex-shrink: 0;
+}
+
+.header .logo .sitename {
+  white-space: nowrap;
+}
+
+.section {
+  overflow: hidden;
+}
+
+.section-title {
+  margin-bottom: 42px;
+  padding-bottom: 0;
+}
+
+.course-item,
+.events-page .card,
+.pricing-page .pricing-item,
+.trainers-page .member {
+  height: 100%;
+}
+
+.course-item > img,
+.events-page .card-img,
+.trainers-page .member-img {
+  overflow: hidden;
+}
+
+.course-item > img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.events-page .card-body {
+  min-height: 210px;
+}
+
+.trainers-page .member {
+  display: flex;
+  flex-direction: column;
+}
+
+.trainers-page .member-img {
+  flex-shrink: 0;
+}
+
+.pricing-page .pricing-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-page .pricing-item ul {
+  flex: 1;
+}
+
+.contact-page iframe {
+  height: 320px;
+}
+
+.contact-page .info-item,
+.contact-page .email-form {
+  min-height: 0;
+}
+
+.course-details-page .course-header,
+.course-details-page .course-curriculum,
+.course-details-page .course-sidebar .pricing-card,
+.course-details-page .course-sidebar .course-info-card,
+.course-details-page .course-sidebar .course-tags {
+  border-radius: 8px;
+}
+
+.course-details-page .tabs .tab-content {
+  min-height: 420px;
+}
+
+.footer {
+  overflow: hidden;
+}
+
+.footer .footer-top {
+  padding: 64px 0 24px;
+}
+
+.footer .footer-links ul li {
+  width: fit-content;
+}
+
+@media (max-width: 991px) {
+  .header {
+    min-height: 68px;
+  }
+
+  .header .container-fluid {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .footer .footer-top {
+    padding-top: 48px;
+  }
+
+  .contact-page iframe {
+    height: 280px;
+  }
+}
+
+@media (max-width: 576px) {
+  .header {
+    min-height: 64px;
+  }
+
+  .header .logo {
+    min-width: 104px;
+  }
+
+  .header .btn-getstarted {
+    margin-right: 8px;
+    margin-left: 8px;
+  }
+
+  .page-title .heading {
+    min-height: 200px;
+  }
+
+  .page-title .heading h1 {
+    font-size: 38px;
+  }
+
+  .section-title {
+    margin-bottom: 32px;
+  }
+
+  .course-item > img {
+    height: 200px;
+  }
+
+  .events-page .card-body {
+    min-height: 0;
+  }
+
+  .footer .footer-top {
+    padding-top: 40px;
+  }
+
+  .contact-page iframe {
+    height: 240px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Consistent Page Layouts
+--------------------------------------------------------------*/
+.header {
+  min-height: 72px;
+  border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+}
+
+.header .btn-getstarted,
+.header .btn-getstarted:focus {
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.page-title {
+  --background-color: #06071a;
+  --heading-color: #ffffff;
+  --default-color: rgba(255, 255, 255, 0.78);
+  background:
+    linear-gradient(90deg, rgba(6, 7, 26, 0.96), rgba(26, 35, 126, 0.72)),
+    url("../img/kcc-building.jpg") center / cover no-repeat;
+}
+
+.page-title .heading {
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  border-top: 0;
+  padding: 56px 0;
+}
+
+.page-title .heading .row {
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+
+.page-title .heading h1 {
+  margin-bottom: 12px;
+  color: #ffffff;
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: 1;
+}
+
+.page-title .heading p {
+  max-width: 680px;
+  color: #f6d24b;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.page-title nav {
+  background: rgba(6, 7, 26, 0.92);
+}
+
+.footer {
+  background: #06071a;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer .footer-about .logo span,
+.footer h4,
+.footer .footer-contact p,
+.footer .footer-links ul a,
+.footer .footer-newsletter p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.footer .footer-newsletter .newsletter-form,
+.footer .footer-newsletter .newsletter-form input[type=email] {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.footer .copyright {
+  border-top-color: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.footer .credits,
+.footer .credits a {
+  color: rgba(255, 255, 255, 0.52);
+}
+
+.courses-page .courses {
+  background: #fbf7ec;
+}
+
+.courses-page .course-item,
+.events-page .card,
+.pricing-page .pricing-item,
+.trainers-page .member,
+.course-details-page .course-sidebar .pricing-card,
+.course-details-page .course-sidebar .course-info-card,
+.course-details-page .course-sidebar .course-tags {
+  border: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.courses-page .course-item {
+  overflow: hidden;
+  border: 0;
+}
+
+.courses-page .course-content {
+  min-height: 250px;
+  padding: 24px;
+}
+
+.courses-page .course-content .category {
+  border-radius: 4px;
+  background: #1a2350;
+}
+
+.courses-page .trainer-profile,
+.index-page .courses .trainer-profile {
+  align-items: center;
+}
+
+.courses-page .trainer-profile .trainer-link,
+.index-page .courses .trainer-profile .trainer-link {
+  padding-left: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.events-page .events {
+  background: #fbf7ec;
+}
+
+.events-page .card {
+  overflow: hidden;
+  border: 0;
+}
+
+.events-page .card-img img,
+.events-page .card:hover img {
+  height: 260px;
+  object-fit: cover;
+}
+
+.trainers-page .trainers {
+  background: #fbf7ec;
+}
+
+.trainers-page .member {
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.trainers-page .member-img img {
+  height: 320px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.trainers-page .member-info {
+  min-height: 210px;
+  padding: 28px;
+}
+
+.pricing-page .pricing {
+  background: #fbf7ec;
+}
+
+.pricing-page .pricing-item {
+  min-height: 520px;
+  background: #ffffff;
+}
+
+.pricing-page .pricing-item.featured {
+  border: 2px solid var(--accent-color);
+}
+
+.pricing-page .pricing-item h4 {
+  min-height: 56px;
+  color: var(--heading-color);
+}
+
+.pricing-page .pricing-item h4 span {
+  font-size: 18px;
+}
+
+.contact-page .contact {
+  background: #fbf7ec;
+}
+
+.contact-page .info-item,
+.contact-page .email-form {
+  height: auto;
+  padding: 28px;
+  border: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.contact-page .email-form input[type=text],
+.contact-page .email-form input[type=email],
+.contact-page .email-form textarea {
+  border-radius: 4px;
+  background: #fffdf7;
+}
+
+.course-details-page .course-details {
+  background: #fffdf7;
+}
+
+.course-details-page .course-header {
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+  border-radius: 8px;
+}
+
+.course-details-page .course-curriculum {
+  border: 0;
+}
+
+.course-details-page .course-sidebar {
+  position: sticky;
+  top: 100px;
+}
+
+.course-details-page .tabs {
+  background: #06071a;
+}
+
+.course-details-page .tabs .nav-tabs {
+  border: 0;
+}
+
+.course-details-page .tabs .nav-link {
+  margin-bottom: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.course-details-page .tabs .nav-link.active {
+  border-color: var(--accent-color);
+  background: var(--accent-color);
+  color: #06071a;
+}
+
+.course-details-page .tabs .tab-pane {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.course-details-page .tabs .tab-pane h3 {
+  color: #ffffff;
+}
+
+.courses-page .course-item .trainer-profile img,
+.index-page .courses .course-item .trainer-profile img {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  max-width: 50px;
+  border-radius: 50px;
+  object-fit: cover;
+  flex: 0 0 50px;
+}
+
+.starter-page-page .starter-section {
+  min-height: 420px;
+  background: #fbf7ec;
+}
+
+@media (max-width: 991px) {
+  .page-title .heading {
+    min-height: 240px;
+  }
+
+  .course-details-page .course-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-title .heading {
+    min-height: 220px;
+    padding: 48px 0;
+  }
+
+  .page-title .heading h1 {
+    font-size: 42px;
+  }
+
+  .page-title .heading p {
+    font-size: 16px;
+  }
+
+  .events-page .card-img img,
+  .events-page .card:hover img {
+    height: 220px;
+  }
+
+  .pricing-page .pricing-item {
+    min-height: auto;
   }
 }
 
