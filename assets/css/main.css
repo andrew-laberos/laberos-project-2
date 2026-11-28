@@ -247,6 +247,25 @@ h6 {
   color: var(--accent-color);
 }
 
+.header .logo .kcc-logo {
+  width: 44px;
+  height: 44px;
+  max-height: none;
+  margin-right: 10px;
+  object-fit: contain;
+}
+
+@media (max-width: 576px) {
+  .header .logo .kcc-logo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .header .logo h1 {
+    font-size: 24px;
+  }
+}
+
 .header .btn-getstarted,
 .header .btn-getstarted:focus {
   color: var(--contrast-color);
@@ -2236,6 +2255,312 @@ section,
 
 .contact .email-form button[type=submit]:hover {
   background: color-mix(in srgb, var(--accent-color), transparent 20%);
+}
+
+/*--------------------------------------------------------------
+# KCC Home Page Layout
+--------------------------------------------------------------*/
+.index-page .header {
+  border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+}
+
+.index-page .hero {
+  min-height: 72vh;
+  align-items: flex-end;
+  padding: 96px 0 72px;
+}
+
+.index-page .hero:before {
+  background:
+    linear-gradient(90deg, rgba(6, 7, 26, 0.92) 0%, rgba(6, 7, 26, 0.68) 52%, rgba(6, 7, 26, 0.18) 100%),
+    linear-gradient(0deg, rgba(6, 7, 26, 0.62), transparent 55%);
+}
+
+.index-page .hero .container {
+  max-width: 1320px;
+}
+
+.index-page .hero h2 {
+  max-width: 760px;
+  color: #ffffff;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.02;
+  letter-spacing: 0;
+}
+
+.index-page .hero p {
+  max-width: 620px;
+  color: #f6d24b;
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.index-page .hero .btn-get-started {
+  min-width: 190px;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent-color);
+  color: #06071a;
+  text-align: center;
+}
+
+.index-page .hero .btn-get-started:hover {
+  background: #f6d24b;
+  border: 0;
+}
+
+.index-page .section {
+  padding: 88px 0;
+}
+
+.index-page .about {
+  background: #fffdf7;
+}
+
+.index-page .about .row {
+  align-items: center;
+}
+
+.index-page .about img {
+  max-height: 520px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.index-page .counts {
+  border-top: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+  border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+}
+
+.index-page .counts .stats-item {
+  border-right: 1px solid color-mix(in srgb, var(--heading-color), transparent 88%);
+}
+
+.index-page .counts .col-lg-3:last-child .stats-item {
+  border-right: 0;
+}
+
+.index-page #features {
+  display: none;
+}
+
+.index-page #why-us {
+  background: var(--heading-color);
+}
+
+.index-page #why-us .why-box {
+  border-radius: 8px;
+  background: var(--accent-color);
+}
+
+.index-page #why-us .icon-box {
+  border: 0;
+  border-radius: 6px;
+  align-items: flex-start !important;
+  text-align: left;
+}
+
+.index-page #why-us .icon-box i {
+  margin-bottom: 20px;
+}
+
+.index-page #why-us .icon-box h4 {
+  margin-bottom: 12px;
+}
+
+.index-page .courses {
+  background: #fbf7ec;
+}
+
+.index-page .courses .course-item {
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.index-page .courses .course-content {
+  min-height: 230px;
+  padding: 24px;
+}
+
+.index-page .courses .course-content .category {
+  border-radius: 4px;
+  background: #1a2350;
+}
+
+.index-page .courses .course-content h3 {
+  min-height: 56px;
+  line-height: 1.25;
+}
+
+.index-page #trainers-index {
+  background: #06071a;
+}
+
+.index-page #trainers-index .member {
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+@media (max-width: 991px) {
+  .index-page .hero {
+    min-height: 620px;
+  }
+
+  .index-page .counts .stats-item {
+    border-right: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .index-page .section {
+    padding: 64px 0;
+  }
+
+  .index-page .hero {
+    min-height: 560px;
+    padding: 72px 0 48px;
+  }
+
+  .index-page .hero h2 {
+    font-size: 42px;
+  }
+
+  .index-page .hero p {
+    font-size: 16px;
+  }
+}
+
+.index-page .hero .kcc-hero-eyebrow {
+  margin: 0 0 16px;
+  color: #f6d24b;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.index-page .hero-secondary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 190px;
+  margin-top: 18px;
+  padding: 10px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  justify-content: center;
+}
+
+.index-page .hero-secondary-link:hover {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.index-page .admissions {
+  background: #06071a;
+}
+
+.index-page .admissions-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 48px;
+  padding: 56px;
+  border: 1px solid rgba(212, 160, 23, 0.45);
+  border-radius: 8px;
+  background:
+    linear-gradient(135deg, rgba(26, 35, 126, 0.86), rgba(26, 35, 80, 0.92)),
+    #06071a;
+}
+
+.index-page .admissions-panel .admissions-label {
+  margin: 0 0 10px;
+  color: #f6d24b;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.index-page .admissions-panel h2 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: clamp(32px, 4vw, 52px);
+}
+
+.index-page .admissions-panel p:not(.admissions-label) {
+  max-width: 650px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.index-page .admissions-actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.index-page .admissions-actions a {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.index-page .admissions-primary {
+  background: var(--accent-color);
+  color: #06071a;
+}
+
+.index-page .admissions-primary:hover {
+  background: #f6d24b;
+  color: #06071a;
+}
+
+.index-page .admissions-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #ffffff;
+}
+
+.index-page .admissions-secondary:hover {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+@media (max-width: 991px) {
+  .index-page .admissions-panel {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+}
+
+@media (max-width: 576px) {
+  .index-page .hero-secondary-link {
+    width: 190px;
+  }
+
+  .index-page .admissions-panel {
+    padding: 32px 24px;
+  }
+
+  .index-page .admissions-actions {
+    flex-direction: column;
+  }
+
+  .index-page .admissions-actions a {
+    width: 100%;
+  }
 }
 
 /*--------------------------------------------------------------
